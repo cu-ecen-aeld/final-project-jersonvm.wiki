@@ -20,16 +20,16 @@ The sensor that I will be using is [SEN55 by Sensirion](https://sensirion.com/pr
 To simplify the sensor integration to the target hardware platform, I will be using the Grove-SEN55 by Seeed Studio. The product page and documentation can be found [here](https://www.seeedstudio.com/Grove-All-in-one-Environmental-Sensor-SEN55-p-5373.html).
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+I will be using the [Sensirion Embedded I2C SEN5x Driver](https://github.com/Sensirion/embedded-i2c-sen5x) as part of my project.
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+I plan to use the lectures about Linux System Programming (threads, GCC, etc), Device Driver Development (customization, installation, etc), System Topics (networking), and Yocto build system (recipes, configuration, etc) for this project. 
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+For this project assignment, the new content that is not included in the lectures is about the I2C protocol and external hardware (sensor) integration. 
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+None.
 
 # Source Code Organization
 TBD: Modify the content below:
