@@ -32,7 +32,7 @@ For this project assignment, the new content that is not tackled in the lectures
 None.
 
 # Source Code Organization
-The Petalinux (Yocto) Repository will be hosted at [https://github.com/jersonvm/SEN55-Web-Server-on-Avnet-MiniZed](https://github.com/jersonvm/SEN55-Web-Server-on-Avnet-MiniZed).
+The Linux build repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-jersonvm](https://github.com/cu-ecen-aeld/final-project-jersonvm).
 
 The application code repository will be hosted at [https://github.com/jersonvm/SEN55-Web-Server-on-Avnet-MiniZed](https://github.com/jersonvm/SEN55-Web-Server-on-Avnet-MiniZed).
 
