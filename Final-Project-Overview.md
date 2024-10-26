@@ -44,4 +44,4 @@ We request X additional repositories for application Y and Z.
 jersonvm
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[https://github.com/cu-ecen-aeld/final-project-jersonvm/wiki/Final-Project-Schedule](https://github.com/cu-ecen-aeld/final-project-jersonvm/wiki/Final-Project-Schedule)
