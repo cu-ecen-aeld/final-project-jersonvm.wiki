@@ -19,6 +19,8 @@ The sensor that I will be using is [SEN55 by Sensirion](https://sensirion.com/pr
 
 To simplify the sensor integration to the target hardware platform, I will be using the Grove-SEN55 by Seeed Studio. The product page and documentation can be found [here](https://www.seeedstudio.com/Grove-All-in-one-Environmental-Sensor-SEN55-p-5373.html).
 
+I will source all the hardware components needed in this project.
+
 # Open Source Projects Used
 I will be using the [Sensirion Embedded I2C SEN5x Driver](https://github.com/Sensirion/embedded-i2c-sen5x) as part of my project.
 
