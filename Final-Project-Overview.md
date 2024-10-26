@@ -26,7 +26,7 @@ I will be using the [Sensirion Embedded I2C SEN5x Driver](https://github.com/Sen
 I plan to use the lectures about Linux System Programming (threads, GCC, etc), Device Driver Development (customization, installation, etc), System Topics (networking), and Yocto build system (recipes, configuration, etc) for this project. 
 
 # New Content
-For this project assignment, the new content that is not included in the lectures is about the I2C protocol and external hardware (sensor) integration. 
+For this project assignment, the new content that is not tackled in the lectures includes the I2C communication protocol and external hardware (sensor) integration. 
 
 # Shared Material
 None.
@@ -40,12 +40,8 @@ ApplicationX code will be hosted in in a repository at [TBD]
 
 We request X additional repositories for application Y and Z.
 
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
-## Team project members:
-
-TBD: list members.  List high level role in the project for each member
+# Team Project Member
+jersonvm
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
