@@ -32,13 +32,9 @@ For this project assignment, the new content that is not tackled in the lectures
 None.
 
 # Source Code Organization
-TBD: Modify the content below:
+The Petalinux (Yocto) Repository will be hosted at [https://github.com/jersonvm/SEN55-Web-Server-on-Avnet-MiniZed](https://github.com/jersonvm/SEN55-Web-Server-on-Avnet-MiniZed).
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+The application code repository will be hosted at [https://github.com/jersonvm/SEN55-Web-Server-on-Avnet-MiniZed](https://github.com/jersonvm/SEN55-Web-Server-on-Avnet-MiniZed).
 
 # Team Project Member
 jersonvm
