@@ -1,17 +1,23 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+For my final project, I will implement a web server for SEN55 all-in-one environmental sensor by Sensirion on the Avnet MiniZed using the Petalinux tools.
 
+![final-project-block-diagram](https://github.com/user-attachments/assets/85ebe8b1-8180-4e69-ae91-1d96cf299557)
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+I plan to use the [AMD/Xilinx Petalinux tools](https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/embedded-software/petalinux-sdk.html) which uses **Yocto** as its base build system. Petalinux is a combination of Yocto with the addition of AMD/Xilinx meta layers and extra tools such as XSCT, XSDB, etc.
+
+The Petalinux documentation page is [here](https://docs.amd.com/r/en-US/ug1144-petalinux-tools-reference-guide/Overview). 
+
+AMD/Xilinx specific Yocto information can be found [here](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841883/Yocto).
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+I will be using the [Avnet MiniZed](https://www.avnet.com/wps/portal/us/products/avnet-boards/avnet-board-families/minized/) as my target hardware platform. It is an AMD/Xilinx Zynq 7Z007S development board. The Zynq 7Z007S device is a FPGA SoC that features a single core ARM Cortex A9 MPCore.
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+Related documentation for the Avnet Minized can be found [here](https://www.avnet.com/wps/portal/us/products/avnet-boards/avnet-board-families/minized/).
+
+The sensor that I will be using is [SEN55 by Sensirion](https://sensirion.com/products/catalog/SEN55). It is an all-in-one solution for measuring air quality parameters such as NOx, VOC, particulate matter, humidity, and temperature. 
+
+To simplify the sensor integration to the target hardware platform, I will be using the Grove-SEN55 by Seeed Studio. The product page and documentation can be found [here](https://www.seeedstudio.com/Grove-All-in-one-Environmental-Sensor-SEN55-p-5373.html).
 
 # Open Source Projects Used
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
