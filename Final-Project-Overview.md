@@ -4,14 +4,14 @@ For my final project, I will implement a web server for SEN55 all-in-one environ
 ![final-project-block-diagram](https://github.com/user-attachments/assets/85ebe8b1-8180-4e69-ae91-1d96cf299557)
 
 # Target Build System
-I plan to use the [AMD/Xilinx Petalinux tools](https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/embedded-software/petalinux-sdk.html) which uses **Yocto** as its base build system. Petalinux is a combination of Yocto with the addition of AMD/Xilinx meta layers and extra tools such as XSCT, XSDB, etc.
+I plan to use a **Yocto** based build system which is integrated to the [AMD/Xilinx Petalinux tools](https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/embedded-software/petalinux-sdk.html). Petalinux is a combination of Yocto with the addition of AMD/Xilinx meta layers and extra tools such as XSCT, XSDB, etc.
 
 The Petalinux documentation page is [here](https://docs.amd.com/r/en-US/ug1144-petalinux-tools-reference-guide/Overview). 
 
 AMD/Xilinx specific Yocto information can be found [here](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841883/Yocto).
 
 # Hardware Platform
-I will be using the [Avnet MiniZed](https://www.avnet.com/wps/portal/us/products/avnet-boards/avnet-board-families/minized/) as my target hardware platform. It is an AMD/Xilinx Zynq 7Z007S development board. The Zynq 7Z007S device is a FPGA SoC that features a single core ARM Cortex A9 MPCore.
+I will be using the [Avnet MiniZed](https://www.avnet.com/wps/portal/us/products/avnet-boards/avnet-board-families/minized/) as my target hardware platform. It is an AMD/Xilinx Zynq 7Z007S development board. The Zynq 7Z007S device is a FPGA SoC that features a single core ARM Cortex A9 MPCore which is fully supported by the Petalinux tools. The Petalinux image can be built for the Avnet MiniZed board by using the XSA file by Avnet.
 
 Related documentation for the Avnet Minized can be found [here](https://www.avnet.com/wps/portal/us/products/avnet-boards/avnet-board-families/minized/).
 
