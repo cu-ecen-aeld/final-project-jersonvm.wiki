@@ -11,7 +11,7 @@ The Petalinux documentation page is [here](https://docs.amd.com/r/en-US/ug1144-p
 AMD/Xilinx specific Yocto information can be found [here](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841883/Yocto).
 
 # Hardware Platform
-I will be using the [Avnet MiniZed](https://www.avnet.com/wps/portal/us/products/avnet-boards/avnet-board-families/minized/) as my target hardware platform. It is an AMD/Xilinx Zynq 7Z007S development board. The Zynq 7Z007S device is a FPGA SoC that features a single core ARM Cortex A9 MPCore which is fully supported by the Petalinux tools. The Petalinux image can be built for the Avnet MiniZed board by using the XSA file by Avnet.
+I will be using the [Avnet MiniZed](https://www.avnet.com/wps/portal/us/products/avnet-boards/avnet-board-families/minized/) as my target hardware platform. It is an AMD/Xilinx Zynq 7Z007S development board. The Zynq 7Z007S device is a FPGA SoC that features a single core ARM Cortex A9 MPCore which is fully supported by the Petalinux tools. The Petalinux image can be built for the Avnet MiniZed board by generating a custom XSA file or by using the XSA file by Avnet. For this project, I will be using a custom XSA.
 
 Related documentation for the Avnet Minized can be found [here](https://www.avnet.com/wps/portal/us/products/avnet-boards/avnet-board-families/minized/).
 
