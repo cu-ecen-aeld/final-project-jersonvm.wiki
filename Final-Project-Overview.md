@@ -25,8 +25,11 @@ I will source all the hardware components needed in this project.
 I will be using the [Sensirion Embedded I2C SEN5x Driver](https://github.com/Sensirion/embedded-i2c-sen5x) as part of my project.
 
 I will also be using the following repositories to support this project development.
+
 [https://github.com/Avnet/bdf](https://github.com/Avnet/bdf)
+
 [https://github.com/Avnet/hdl](https://github.com/Avnet/hdl)
+
 [https://github.com/Avnet/petalinux](https://github.com/Avnet/petalinux)
 
 # Previously Discussed Content
