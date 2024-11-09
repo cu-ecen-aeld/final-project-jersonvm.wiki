@@ -24,13 +24,10 @@ I will source all the hardware components needed in this project.
 # Open Source Projects Used
 I will be using the [Sensirion Embedded I2C SEN5x Driver](https://github.com/Sensirion/embedded-i2c-sen5x) as part of my project.
 
-I will also be using the following repositories to support this project development.
-
-[https://github.com/Avnet/bdf](https://github.com/Avnet/bdf)
-
-[https://github.com/Avnet/hdl](https://github.com/Avnet/hdl)
-
-[https://github.com/Avnet/petalinux](https://github.com/Avnet/petalinux)
+I will also be using the following Avnet repositories to support this project development.
+* [https://github.com/Avnet/bdf](https://github.com/Avnet/bdf)
+* [https://github.com/Avnet/hdl](https://github.com/Avnet/hdl)
+* [https://github.com/Avnet/petalinux](https://github.com/Avnet/petalinux)
 
 # Previously Discussed Content
 I plan to use the lectures about Linux System Programming (threads, GCC, etc), Device Driver Development (customization, installation, etc), System Topics (networking), and Yocto build system (recipes, configuration, etc) for this project. 
