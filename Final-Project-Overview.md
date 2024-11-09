@@ -11,7 +11,7 @@ The Petalinux documentation page is [here](https://docs.amd.com/r/en-US/ug1144-p
 AMD/Xilinx specific Yocto information can be found [here](https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841883/Yocto).
 
 # Hardware Platform
-I will be using the [Avnet MiniZed](https://www.avnet.com/wps/portal/us/products/avnet-boards/avnet-board-families/minized/) as my target hardware platform. It is an AMD/Xilinx Zynq 7Z007S development board. The Zynq 7Z007S device is a FPGA SoC that features a single core ARM Cortex A9 MPCore which is fully supported by the Petalinux tools. The Petalinux image can be built for the Avnet MiniZed board by generating a custom XSA file or by using the XSA file by Avnet. For this project, I will be using a custom XSA.
+I will be using the [Avnet MiniZed](https://www.avnet.com/wps/portal/us/products/avnet-boards/avnet-board-families/minized/) as my target hardware platform. It is an AMD/Xilinx Zynq 7Z007S development board. The Zynq 7Z007S device is a FPGA SoC that features a single core ARM Cortex A9 MPCore which is fully supported by the Petalinux tools. The Petalinux image can be built for the Avnet MiniZed board by generating a custom XSA file. For this project, I will be using the XSA file generated using the minized_sbc_base project created using the reference projects mentioned [below](https://github.com/cu-ecen-aeld/final-project-jersonvm/wiki/Final-Project-Overview#open-source-projects-used). 
 
 Related documentation for the Avnet Minized can be found [here](https://www.avnet.com/wps/portal/us/products/avnet-boards/avnet-board-families/minized/).
 
@@ -24,6 +24,11 @@ I will source all the hardware components needed in this project.
 # Open Source Projects Used
 I will be using the [Sensirion Embedded I2C SEN5x Driver](https://github.com/Sensirion/embedded-i2c-sen5x) as part of my project.
 
+I will also be using the following repositories to support this project development.
+[https://github.com/Avnet/bdf](https://github.com/Avnet/bdf)
+[https://github.com/Avnet/hdl](https://github.com/Avnet/hdl)
+[https://github.com/Avnet/petalinux](https://github.com/Avnet/petalinux)
+
 # Previously Discussed Content
 I plan to use the lectures about Linux System Programming (threads, GCC, etc), Device Driver Development (customization, installation, etc), System Topics (networking), and Yocto build system (recipes, configuration, etc) for this project. 
 
@@ -34,7 +39,7 @@ For this project assignment, the new content that is not tackled in the lectures
 None.
 
 # Source Code Organization
-The Linux build repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-jersonvm](https://github.com/cu-ecen-aeld/final-project-jersonvm).
+The Linux build repository will be hosted at [https://github.com/jersonvm/SEN55-Web-Server-on-Avnet-MiniZed](https://github.com/jersonvm/SEN55-Web-Server-on-Avnet-MiniZed).
 
 The application code repository will be hosted at [https://github.com/jersonvm/SEN55-Web-Server-on-Avnet-MiniZed](https://github.com/jersonvm/SEN55-Web-Server-on-Avnet-MiniZed).
 
