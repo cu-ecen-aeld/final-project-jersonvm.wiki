@@ -12,5 +12,6 @@
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :heavy_check_mark:  | jersonvm              | [Build Linux Image](https://github.com/cu-ecen-aeld/final-project-jersonvm/issues/1) |
 | Sprint 1     | :heavy_check_mark:       | jersonvm              | [Flash the Linux Image to the Target Hardware](https://github.com/cu-ecen-aeld/final-project-jersonvm/issues/2) |
-| Sprint 2     | :red_circle:                | jersonvm              | [Sensor Communication Application Code](https://github.com/cu-ecen-aeld/final-project-jersonvm/issues/3) |
+| Sprint 2     | :heavy_plus_sign:                | jersonvm              | [MiniZed board Wi-Fi Setup](https://github.com/cu-ecen-aeld/final-project-jersonvm/issues/3) |
+| Sprint 2     | :heavy_plus_sign:                | jersonvm              | [Sensor Communication Application Code](https://github.com/cu-ecen-aeld/final-project-jersonvm/issues/4) |
 | Sprint 3     | :red_circle:       | jersonvm              | [Web Server Application Code](https://github.com/cu-ecen-aeld/final-project-jersonvm/issues/4) |
