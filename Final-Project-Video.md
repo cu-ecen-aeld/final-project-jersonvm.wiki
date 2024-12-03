@@ -11,7 +11,7 @@ The video demonstrates:
 * Hosted webpage showing sensor readings
 
 ## Challenges
-My most difficult challenge when implementing this project were:
+My most difficult challenges when implementing this project were:
 * Automating the whole build process. My script is running some tool scripts that do not have return codes.
 * Time consuming build due to large software packages, missing repositories, and retries
 
